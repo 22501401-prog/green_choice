@@ -1,0 +1,38 @@
+.contato{
+    display:grid;
+    justify-content: center;
+    gap:25px;
+    padding:40px;
+}
+.contato h1{
+    color:#d39b2d;
+}
+.descricao{
+    max-width:700px;
+    text-align:center;
+    font-size:1.1rem;
+}
+.btn-formulario{
+    text-decoration:none;
+    color:black;
+    background:#6fd45d;
+    padding:18px 60px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+.btn-formulario:hover{
+    transform:scale(1.05);
+}
+.informacoes{
+    display:grid;
+    gap:20px;
+    justify-self:start;
+    margin-top:30px;
+}
+.banner img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+

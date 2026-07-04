@@ -1,0 +1,42 @@
+.header{
+    display:grid;
+    grid-template-columns:150px 1fr;
+    align-items:center;
+    padding:20px;
+    background:#eef8e4;
+    border-bottom:5px solid #43c443;
+    position:sticky;
+    top: 0;
+    z-index:100;
+}
+.logo img{
+    width:100px;
+    border-radius: 50%;
+}
+.menu{
+    display:grid;
+    grid-auto-flow:column;
+    justify-content:center;
+    gap:20px;
+}
+.menu a{
+    text-decoration:none;
+    color:#666;
+}
+.footer{
+    width:100%;
+    background:#7ea57c;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    padding:30px 50px;
+    color:white;
+    margin-top:50px;
+}
+.footer-esquerda,
+.footer-direita{
+    display:grid;
+    gap:10px;
+}
+.footer-direita{
+    justify-items:end;
+}
